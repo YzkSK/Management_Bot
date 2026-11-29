@@ -14,12 +14,12 @@
   "dependencies": {
     "@management-bot/db": "workspace:*",
     "@management-bot/shared": "workspace:*",
-    "@trpc/server": "^11.28.3",
+    "@trpc/server": "^11.31.3",
     "drizzle-orm": "^0.45.4"
   },
   "devDependencies": {
     "@types/bun": "^1.4.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "^6.0.3",
     "zod": "^4.6.7"
   }
