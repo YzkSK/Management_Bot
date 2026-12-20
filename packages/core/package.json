@@ -20,14 +20,14 @@
   "dependencies": {
     "@management-bot/db": "workspace:*",
     "@management-bot/shared": "workspace:*",
-    "@sapphire/framework": "^5.3.0",
-    "@trpc/server": "^11.28.3",
+    "@sapphire/framework": "^6.0.0",
+    "@trpc/server": "^11.36.17",
     "discord.js": "^14.28.1",
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.2.0"
   },
   "devDependencies": {
     "@types/bun": "^1.4.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "typescript": "^6.0.3"
   }
 }
