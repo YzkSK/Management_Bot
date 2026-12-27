@@ -1,10 +1,10 @@
-FROM oven/bun:1.4-alpine@sha256:4cf82f5686b196504fe119db3fcd9185b191f82ece82c40680e597228ec6070a AS build
+FROM oven/bun:1.5-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645 AS build
 WORKDIR /repo
 COPY . .
 RUN bun install --frozen-lockfile
 RUN bunx turbo run build --filter=@management-bot/bot
 
-FROM oven/bun:1.4-alpine@sha256:4cf82f5686b196504fe119db3fcd9185b191f82ece82c40680e597228ec6070a AS runtime
+FROM oven/bun:1.5-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645 AS runtime
 ENV NODE_ENV=production
 WORKDIR /repo
 COPY --from=build --chown=bun:bun /repo /repo
