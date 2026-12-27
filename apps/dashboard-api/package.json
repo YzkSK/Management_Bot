@@ -12,7 +12,7 @@
     "dev": "bun run src/index.ts"
   },
   "dependencies": {
-    "@hono/trpc-server": "^0.4.0",
+    "@hono/trpc-server": "^0.4.3",
     "@management-bot/activity": "workspace:*",
     "@management-bot/config": "workspace:*",
     "@management-bot/dashboard-access": "workspace:*",
@@ -22,14 +22,14 @@
     "@management-bot/role-management": "workspace:*",
     "@management-bot/shared": "workspace:*",
     "@management-bot/temp-voice": "workspace:*",
-    "@trpc/server": "^11.28.3",
-    "hono": "^4.13.19",
-    "ioredis": "^6.0.0",
+    "@trpc/server": "^11.37.2",
+    "hono": "^5.0.5",
+    "ioredis": "^6.2.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
-    "@types/node": "^26.6.6",
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12",
     "drizzle-orm": "^0.45.4",
     "typescript": "^6.0.3"
   }
